@@ -1,5 +1,7 @@
 # Counting sources from noisy links and exact pair audits
 
+[简体中文](README.zh.md)
+
 A search tool finds six reports. Three sources might each have been quoted twice. Or one source might have been quoted three times, alongside three other sources quoted once each. Both cases give exactly three pairs with a common source, yet one has three sources and the other four. How many pairs must we check against the original records to get a reliable count?
 
 This project studies that question for bounded groups and an observed noisy graph. Existing work covers sampled component counts, candidate-link verification, noisy motif corrections and detection of planted matchings. Our main result gives a rate for **all adaptive pair-audit policies estimating the count**, together with a procedure that chooses centers in advance. [Paper](paper.pdf) · [LaTeX source](paper.tex) · [Rebuild the PDF](BUILD.md) · [Lean scope](proof/README.md) · [Experiments](study/README.md)
